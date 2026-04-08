@@ -42,10 +42,11 @@ def plot_robot(L1, L2, L3):
     plt.show()
     
 if __name__ == "__main__":
+    random = np.random.uniform(0.2, 0.3, size=(5,3))
     
-    plot_robot(0.2,0.2,0.2)
-    plot_robot(0.18,0.22,0.2)
-    plot_robot(0.15,0.25,0.2)
+    for L1, L2, L3 in random:
+        plot_robot(L1,L2,L3)
+
     
     
 

@@ -17,7 +17,7 @@ def inverse_kinematics(x,y):
     for theta2 in theta2_candidates:
         k1 = l1+l2 * np.cos(theta2)
         k2 = l2* np.sin(theta2)
-        theta1 = np.atan2(y,x) - np.atan2(k1,k2)
+        theta1 = np.atan2(y,x) - np.atan2(k2,k1)
         solutions.append((theta1,theta2))
         
     return solutions
